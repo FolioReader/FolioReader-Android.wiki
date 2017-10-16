@@ -63,7 +63,7 @@ public class HighlightData implements HighLight {
 
 ```
 
-In you Application
+In your Application.
 
 ```java
 FolioReader folioReader = new FolioReader(context);
