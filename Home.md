@@ -2,7 +2,25 @@
 
  <h1 align="center"> <strong>Welcome to the FolioReader-Android wiki!</strong></h1>
 
-FolioReader-Android is an ePub reader and parser framework written in Java.
+FolioReader-Android is an ePub reader written in Java.
+
+### Gradle
+Add following dependency to your app build.gradle
+``` java
+compile 'com.folioreader:folioreader:0.3.6'
+```
+
+Add maven repository to your top level build.gradle
+
+```groovy
+allprojects {
+    repositories {
+        maven {
+            url "http://dl.bintray.com/mobisystech/maven"
+        }
+    }
+}
+```
 
 ### Usage
 
