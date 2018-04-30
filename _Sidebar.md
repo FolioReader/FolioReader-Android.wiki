@@ -1,12 +1,9 @@
 * [Home](https://github.com/FolioReader/FolioReader-Android/wiki)
-
 * [Configuration](https://github.com/FolioReader/FolioReader-Android/wiki/Configuration)
     * [Custom Configuration](https://github.com/FolioReader/FolioReader-Android/wiki/Custom-Configuration)
-
 * [Highlight](https://github.com/FolioReader/FolioReader-Android/wiki/Highlight)
     * [Highlight Action](https://github.com/FolioReader/FolioReader-Android/wiki/Highlight-Action)
     * [Highlight Event](https://github.com/FolioReader/FolioReader-Android/wiki/Highlight-Event)
-
 * [ReadPosition](https://github.com/FolioReader/FolioReader-Android/wiki/ReadPosition)
     * [Get ReadPosition](https://github.com/FolioReader/FolioReader-Android/wiki/Get-ReadPosition)
     * [Set ReadPosition](https://github.com/FolioReader/FolioReader-Android/wiki/Set-ReadPosition)
