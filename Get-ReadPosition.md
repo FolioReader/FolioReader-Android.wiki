@@ -4,7 +4,17 @@ Implement `ReadPositionListener` or create it's anonymous implementation -
 folioReader.setReadPositionListener(new ReadPositionListener() {
     @Override
     public void saveReadPosition(ReadPosition readPosition) {
-        // Here you can save last read position in your local or remote db
+        
+        /*Here you get the ReadPositionImpl object which implements ReadPosition.
+        ReadPosition has toJson() method which gives JSON in following format - 
+        {
+        	bookId : string
+        	chapterIndex : integer
+        	chapterHref : string
+        	usingId : boolean
+        	value : string
+        }
+        You can save this last read position in your local or remote db*/
     }
 });
 ```
