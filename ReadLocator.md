@@ -5,7 +5,7 @@ open class ReadLocator : Locator, Parcelable
 ```
 
 ReadLocator is extended from Locator class of [r2-shared-kotlin](https://github.com/codetoart/r2-shared-kotlin). <br/>
-Locator concept is based on [this document](https://github.com/readium/architecture/tree/master/locators). <br/>
+Locator concept is based on [this document](https://github.com/readium/architecture/tree/master/models/locators). <br/>
 
 It has `bookId` field for identifying EPUB uniquely. <br/>
 ReadLocator currently relies only on [EPUB CFI](http://www.idpf.org/epub/linking/cfi/epub-cfi.html) as `locations`. <br/>
